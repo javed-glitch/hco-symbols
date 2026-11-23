@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-01",
+ "updated": "2026-11-23",
  "groups": [
   "Satellites",
   "Swing-eligible",
@@ -49,7 +49,7 @@
   },
   {
    "sym": "AMAT",
-   "group": "Satellites",
+   "group": "Swing-eligible",
    "ccy": "$",
    "feeds": [
     "cycle",
@@ -85,7 +85,7 @@
   },
   {
    "sym": "GOOGL",
-   "group": "Swing-eligible",
+   "group": "Satellites",
    "ccy": "$",
    "feeds": [
     "cycle",
@@ -105,7 +105,7 @@
   },
   {
    "sym": "BE",
-   "group": "Watch",
+   "group": "Satellites",
    "ccy": "$",
    "feeds": [
     "cycle",
